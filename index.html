@@ -24,6 +24,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/brand-mark.png" type="image/png">
   <link rel="stylesheet" href="assets/site.css?v=89b0420db826">
+  <link rel="stylesheet" href="assets/closing.css?v=47c4bc857111">
   <script defer src="assets/download.js?v=c5361a75a26e"></script>
   <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -82,7 +83,7 @@
       </div>
     </section>
 
-    <section class="devices wrap" aria-labelledby="devices-title">
+    <section class="devices wrap" id="devices" aria-labelledby="devices-title">
       <div class="device-story">
         <h2 id="devices-title">手边有什么屏，<span>就用什么屏。</span></h2>
         <p>在电脑上运行 SideScreen，手机、平板或备用电脑就能在浏览器里显示独立的桌面。</p>
@@ -111,11 +112,89 @@
       </div>
     </section>
   </main>
-  <footer class="site-footer">
-    <div class="footer-inner wrap">
-      <a class="brand" href="./" aria-label="SideScreen 首页"><img src="assets/brand-mark.png" width="35" height="35" alt="">SideScreen</a>
-      <nav class="footer-links" aria-label="页脚导航"><a href="guide/">连接指南</a><a href="sitemap.xml">站点地图</a></nav>
+  <footer class="closing" id="closing">
+    <div class="sc-stage">
+      <section class="sc-cta" aria-labelledby="closing-title">
+        <div class="sc-copy">
+          <p class="sc-pill"><svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 3 1.55 4.45L15 9l-4.45 1.55L9 15l-1.55-4.45L3 9l4.45-1.55zM18 13l.9 2.6L21.5 16.5l-2.6.9L18 20l-.9-2.6-2.6-.9 2.6-.9z"/></svg> 无线副屏</p>
+          <h2 id="closing-title"><span class="sc-line">让手边的屏幕</span><span class="sc-line">成为你的副屏。</span></h2>
+          <p class="sc-intro">在电脑上打开 SideScreen，让同一局域网里的手机或平板扫码配对。把笔记拖到副屏，主屏留给手头的工作。</p>
+          <a class="sc-action" href="guide/">连接第一块副屏 <svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+        </div>
+        <div class="sc-showcase">
+          <div class="sc-panel" aria-hidden="true">
+            <div class="sc-panel-window">
+              <div class="sc-panel-bar">
+                <svg class="sc-panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="4.5" width="15" height="11.5" rx="2"/><path d="M7 19.5h7m-4.5-3.5v3.5"/><rect x="14.5" y="10.5" width="7" height="9" rx="1.4" fill="#30251c"/></svg>
+                <span>SideScreen</span><span class="sc-panel-ready">主机已就绪</span>
+              </div>
+              <div class="sc-panel-content">
+                <strong class="sc-panel-title">显示器工作台</strong>
+                <div class="sc-panel-map">
+                  <img class="sc-panel-diagram" src="assets/display-pair.svg" width="268" height="172" alt="">
+                </div>
+                <div class="sc-panel-device">
+                  <svg class="sc-panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="5" width="19" height="14" rx="2.2"/><path d="M17.7 11v2"/></svg>
+                  <span>平板</span><span class="sc-panel-spec">1280 × 800</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="sc-directory">
+        <div class="sc-brand-info">
+          <a class="sc-brand" href="./" aria-label="SideScreen 首页"><span class="sc-brand-mark" aria-hidden="true"></span>SideScreen</a>
+          <p>把手机、平板和备用电脑变成桌面的延伸。</p>
+          <div class="sc-social">
+            <a href="https://github.com/sidescreen/sidescrn.com/issues" aria-label="反馈问题" title="反馈问题"><svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h16v12H9l-5 4z"/><path d="M8 9h8m-8 4h5"/></svg></a>
+            <a href="https://github.com/sidescreen/sidescrn.com/releases" aria-label="查看发布记录" title="查看发布记录"><svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3.5 4.5.4 7.2 8.5 8.5 7.9-7.9-8.5-8.5-7.2-.4a1 1 0 0 0-1.1 1.1Z"/><circle cx="8.1" cy="8" r="1.2"/></svg></a>
+            <a href="https://github.com/sidescreen/sidescrn.com/releases.atom" aria-label="版本更新订阅源" title="版本更新订阅源"><svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1.1" fill="currentColor"/><path d="M4 10a10 10 0 0 1 10 10M4 4a16 16 0 0 1 16 16"/></svg></a>
+          </div>
+        </div>
+        <nav aria-label="产品">
+          <h3>产品</h3>
+          <ul>
+            <li><a href="#devices">使用场景</a></li>
+            <li><a href="#performance">传输体验</a></li>
+            <li><a href="https://github.com/sidescreen/sidescrn.com/releases">版本记录</a></li>
+          </ul>
+        </nav>
+        <nav aria-label="支持">
+          <h3>支持</h3>
+          <ul>
+            <li><a href="guide/#requirements">主机要求</a></li>
+            <li><a href="guide/#pairing">扫码配对</a></li>
+            <li><a href="guide/#troubleshooting">连接排查</a></li>
+            <li><a href="sitemap.xml">站点地图</a></li>
+          </ul>
+        </nav>
+        <div class="sc-updates">
+          <h3>订阅版本更新</h3>
+          <a class="sc-feed" href="https://github.com/sidescreen/sidescrn.com/releases.atom">获取更新订阅源<span class="sc-feed-key"><svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></a>
+          <p>在订阅阅读器中关注新版本。</p>
+        </div>
+      </div>
+      <div class="sc-imprint">
+        <img class="sc-hand sc-hand-left" src="assets/marble-left.png" width="582" height="290" loading="lazy" decoding="async" alt="">
+        <img class="sc-hand sc-hand-right" src="assets/marble-right.png" width="558" height="328" loading="lazy" decoding="async" alt="">
+        <p class="sc-credit">© 2026 SideScreen<small>浏览器无线副屏</small></p>
+        <div class="sc-wordmark" aria-hidden="true">SideScreen</div>
+      </div>
     </div>
   </footer>
+  <script>
+    if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+      const entrance = new IntersectionObserver(entries => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('sc-entered');
+            entrance.unobserve(entry.target);
+          }
+        }
+      });
+      document.querySelectorAll('#closing .sc-cta, #closing .sc-directory').forEach(section => entrance.observe(section));
+    }
+  </script>
 </body>
 </html>

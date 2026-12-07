@@ -75,6 +75,22 @@ class SiteTests(unittest.TestCase):
                 self.assertIn("defer", scripts[0])
                 self.assertEqual(urlsplit(urljoin(self.base + path, scripts[0]["src"])).path, "/assets/download.js")
 
+    def test_homepage_closing_section(self):
+        for path in ("", "en/"):
+            with self.subTest(path=path):
+                page = self.pages[path]
+                self.assertEqual(len(page.find("footer", id="closing")), 1)
+                self.assertEqual(len(page.find("h2", id="closing-title")), 1)
+                action, = page.find("a", **{"class": "sc-action"})
+                self.assertEqual(urljoin(self.base + path, action["href"]), self.base + path + "guide/")
+                feed, = page.find("a", **{"class": "sc-feed"})
+                self.assertEqual(feed["href"], "https://github.com/sidescreen/sidescrn.com/releases.atom")
+                for side in ("left", "right"):
+                    hand, = page.find("img", **{"class": f"sc-hand sc-hand-{side}"})
+                    self.assertEqual(hand["alt"], "")
+                    self.assertEqual(urlsplit(urljoin(self.base + path, hand["src"])).path,
+                                     f"/assets/marble-{side}.png")
+
     def test_setup_is_in_the_guide(self):
         for path in ("", "en/"):
             with self.subTest(path=path):
