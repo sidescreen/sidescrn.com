@@ -62,12 +62,14 @@ class SiteTests(unittest.TestCase):
                 with self.subTest(path=path, topic=pattern):
                     self.assertRegex(body, pattern)
 
-    def test_setup_ends_with_pairing(self):
+    def test_setup_is_in_the_guide(self):
         for path in ("", "en/"):
             with self.subTest(path=path):
-                source = self.pages[path].source
-                steps = source.split('<ol class="steps">', 1)[1].split("</ol>", 1)[0]
-                self.assertEqual(steps.count("<li>"), 2)
+                home = self.pages[path]
+                self.assertFalse(home.find("section", id="how"))
+                self.assertFalse(home.find("section", id="plans"))
+                self.assertTrue(home.find("a", href="guide/"))
+                self.assertTrue(self.pages[path + "guide/"].find("section", id="pairing"))
 
     def test_homepage_phone_images(self):
         for path, phone in [("", "手机"), ("en/", "phone|handset")]:

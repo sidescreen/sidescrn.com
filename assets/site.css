@@ -24,7 +24,7 @@ figure, h1, h2, h3, p { margin: 0; }
 .icon { width: 20px; height: 20px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
 .arrow { display: inline-block; font: 1.15em/1 system-ui, sans-serif; }
 .mast { border-bottom: 1px solid var(--line); }
-.mast-inner, .navigation, .brand, .tools, .footer-inner, .footer-links, .section-top, .cover-actions { display: flex; align-items: center; }
+.mast-inner, .navigation, .brand, .tools, .footer-inner, .footer-links, .cover-actions { display: flex; align-items: center; }
 .mast-inner { min-height: 72px; gap: clamp(12px,2.5vw,36px); }
 .brand { gap: 7px; font-size: 25px; font-weight: 720; letter-spacing: -.065em; line-height: 1; }
 .brand img { width: 36px; height: 36px; }
@@ -62,33 +62,19 @@ h3 { font-size: clamp(18px,1.5vw,23px); font-weight: 650; line-height: 1.35; let
 .devices { display: grid; grid-template-columns: 1fr 1.08fr; gap: clamp(38px,7vw,115px); align-items: center; padding-block: clamp(46px,6vw,94px); }
 .device-story h2 { font-size: clamp(34px,3.7vw,58px); }
 .device-story h2 span { display: block; }
-.device-story p, .plans-intro p { margin-top: 16px; color: var(--muted); max-width: 46ch; }
+.device-story p { margin-top: 16px; color: var(--muted); max-width: 46ch; }
 .text-link, .back { color: var(--pine); }
 .device-story .text-link { margin-top: 9px; }
 .device-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .device-list li { display: flex; align-items: flex-start; gap: 18px; padding-block: 15px; border-bottom: 1px solid var(--line); }
 .device-list .icon { width: 33px; height: 33px; color: var(--pine); margin-top: 2px; }
-.device-list p, .steps p, .performance-grid p { color: var(--muted); line-height: 1.7; }
+.device-list p, .performance-grid p { color: var(--muted); line-height: 1.7; }
 .device-list p { margin-top: 4px; }
 .performance { background: var(--wash); padding-block: clamp(42px,5vw,78px); }
 .performance-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px,4.5vw,76px); margin-top: clamp(24px,3vw,44px); }
 .performance-grid article { border-top: 1px solid #91a99c; padding-top: 17px; }
 .performance-grid h3 { margin-bottom: 8px; }
 .performance-grid p { max-width: 57ch; }
-.setup { padding-block: clamp(44px,5vw,78px); }
-.section-top { justify-content: space-between; gap: 8px 20px; flex-wrap: wrap; margin-bottom: 26px; }
-.steps { counter-reset: step; display: grid; grid-template-columns: repeat(2,1fr); gap: clamp(16px,3.5vw,52px); padding: 0; margin: 0; list-style: none; }
-.steps li { counter-increment: step; border-top: 1px solid var(--line); padding-top: 16px; }
-.steps h3 { display: flex; gap: 9px; align-items: baseline; }
-.steps h3::before { content: counter(step, decimal-leading-zero); font: 500 13px/1 ui-monospace, monospace; color: var(--pine); }
-.steps p { margin-top: 9px; }
-.plans { display: grid; grid-template-columns: .8fr 1.3fr; gap: clamp(30px,6vw,96px); align-items: start; border-top: 1px solid var(--line); padding-block: clamp(44px,5vw,80px); }
-.plans table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
-.plans th, .plans td { text-align: left; padding: 13px 8px; border-bottom: 1px solid var(--line); }
-.plans th:first-child { padding-left: 0; }
-.plans thead th { border-bottom: 2px solid #8ca193; color: var(--pine); }
-.plans tbody th { font-weight: 540; }
-.footnote { margin-top: 13px; color: var(--muted); font-size: 13px; }
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { min-height: 78px; justify-content: space-between; gap: 8px 18px; flex-wrap: wrap; }
 .footer-inner .brand { font-size: 20px; }
@@ -123,7 +109,7 @@ code { font: .91em ui-monospace, monospace; background: var(--wash); padding: .1
   .navigation { display: none; }
   .tools { margin-left: auto; gap: 11px; }
   .header-guide { min-height: 40px; padding-inline: 10px; }
-  .devices, .plans { grid-template-columns: 1fr; }
+  .devices { grid-template-columns: 1fr; }
   .cover-copy { padding: 32px 20px 28px; }
   .cover h1, html[lang="en"] .cover h1 { font-size: clamp(43px,8.6vw,61px); margin: 15px 0 13px; }
   .cover-actions { margin-top: 18px; }
@@ -134,9 +120,6 @@ code { font: .91em ui-monospace, monospace; background: var(--wash); padding: .1
   .device-story .text-link { margin-top: 3px; }
   .device-list li { gap: 13px; }
   .performance-grid { gap: 20px; }
-  .steps { grid-template-columns: 1fr; gap: 17px; }
-  .section-top { margin-bottom: 15px; }
-  .plans { gap: 16px; }
   .footer-inner { padding-block: 13px; }
   .footer-links { gap: 13px; }
   .guide { padding-block: 22px 46px; }
@@ -148,5 +131,4 @@ code { font: .91em ui-monospace, monospace; background: var(--wash); padding: .1
   .mast-inner { width: calc(100% - 24px); }
   .tools { gap: 6px; }
   .header-guide .arrow { display: none; }
-  .plans th, .plans td { padding-inline: 4px; }
 }
