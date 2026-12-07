@@ -62,6 +62,19 @@ class SiteTests(unittest.TestCase):
                 with self.subTest(path=path, topic=pattern):
                     self.assertRegex(body, pattern)
 
+    def test_homepage_downloads(self):
+        for path in ("", "en/"):
+            with self.subTest(path=path):
+                page = self.pages[path]
+                self.assertEqual([b["data-download"] for b in page.find("button")], ["windows", "linux"])
+                status, = page.find("p", role="status")
+                for message in ("data-checking", "data-unavailable", "data-error"):
+                    self.assertTrue(status[message])
+                scripts = [s for s in page.find("script") if s.get("src")]
+                self.assertEqual(len(scripts), 1)
+                self.assertIn("defer", scripts[0])
+                self.assertEqual(urlsplit(urljoin(self.base + path, scripts[0]["src"])).path, "/assets/download.js")
+
     def test_setup_is_in_the_guide(self):
         for path in ("", "en/"):
             with self.subTest(path=path):

@@ -23,7 +23,8 @@
   <meta property="og:image:alt" content="笔记本显示日落主题幻灯片，旁边的手机横放在支架上，浏览器独立显示演讲提纲。">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/brand-mark.png" type="image/png">
-  <link rel="stylesheet" href="assets/site.css?v=9de8b2a585c6">
+  <link rel="stylesheet" href="assets/site.css?v=89b0420db826">
+  <script defer src="assets/download.js?v=c5361a75a26e"></script>
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -64,8 +65,13 @@
           <p class="category">浏览器无线副屏</p>
           <h1 id="hero-title">急需一块副屏？<em>拿出手机。</em></h1>
           <p class="cover-lead">出差、开会，手边的手机、平板或备用电脑都能当副屏。和主机连入同一局域网，副屏只需打开兼容的浏览器。</p>
-          <div class="cover-actions">
-            <a class="primary" href="guide/">查看连接指南 <span class="arrow" aria-hidden="true">→</span></a>
+          <div class="cover-actions" id="downloads" hidden>
+            <button class="primary" type="button" data-download="windows">下载 Windows x64 版 <span class="arrow" aria-hidden="true">↓</span></button>
+            <button class="primary secondary" type="button" data-download="linux">下载 Linux x64 版 <span class="arrow" aria-hidden="true">↓</span></button>
+          </div>
+          <p id="download-status" class="download-status" role="status" data-checking="正在查询最新版本…" data-unavailable="首个版本尚未发布，请稍后再试。" data-error="暂时无法获取下载链接，请稍后重试。"></p>
+          <div class="cover-actions cover-links">
+            <a class="cover-link" href="guide/">查看连接指南 <span class="arrow" aria-hidden="true">→</span></a>
             <a class="cover-link" href="#performance">低延迟与稳定性 <span class="arrow" aria-hidden="true">↓</span></a>
           </div>
         </div>

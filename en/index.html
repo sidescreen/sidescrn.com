@@ -23,7 +23,8 @@
   <meta property="og:image:alt" content="A laptop shows a sunset slide while a phone on a stand displays the speaker’s notes in its browser.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/brand-mark.png" type="image/png">
-  <link rel="stylesheet" href="../assets/site.css?v=9de8b2a585c6">
+  <link rel="stylesheet" href="../assets/site.css?v=89b0420db826">
+  <script defer src="../assets/download.js?v=c5361a75a26e"></script>
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -64,8 +65,13 @@
           <p class="category">Wireless browser display</p>
           <h1 id="hero-title">Need a second screen?<em>Use your phone.</em></h1>
           <p class="cover-lead">Presenting on the go? Put your notes on your phone. A tablet or spare computer works too. Connect it to the same local network as your host and open a compatible browser.</p>
-          <div class="cover-actions">
-            <a class="primary" href="guide/">Read the setup guide <span class="arrow" aria-hidden="true">→</span></a>
+          <div class="cover-actions" id="downloads" hidden>
+            <button class="primary" type="button" data-download="windows">Download for Windows x64 <span class="arrow" aria-hidden="true">↓</span></button>
+            <button class="primary secondary" type="button" data-download="linux">Download for Linux x64 <span class="arrow" aria-hidden="true">↓</span></button>
+          </div>
+          <p id="download-status" class="download-status" role="status" data-checking="Checking the latest version…" data-unavailable="The first release is not available yet. Please try again later." data-error="The download is temporarily unavailable. Please try again."></p>
+          <div class="cover-actions cover-links">
+            <a class="cover-link" href="guide/">Read the setup guide <span class="arrow" aria-hidden="true">→</span></a>
             <a class="cover-link" href="#performance">Latency &amp; stability <span class="arrow" aria-hidden="true">↓</span></a>
           </div>
         </div>
