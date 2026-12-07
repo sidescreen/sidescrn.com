@@ -50,17 +50,24 @@ class SiteTests(unittest.TestCase):
     def test_homepage_content(self):
         topics = {
             "": [r"浏览器", r"手机", r"临时|应急|偶尔|需要时|随手|出差",
-                 r"局域网|同一.{0,12}网络|同一.{0,12}wi-?fi", r"webrtc",
-                 r"(?:90|九十)\s*秒", r"重连|恢复|重新连|接回|断线|断开"],
+                 r"局域网|同一.{0,12}网络|同一.{0,12}wi-?fi",
+                 r"低延迟", r"重连|恢复|重新连|接回|断线|断开"],
             "en/": [r"browser", r"phone|handset", r"temporar|in a pinch|when(?:ever)? you need|on the go|occasional|on demand",
-                    r"local network|\blan\b|same.{0,15}(?:network|wi-?fi)", r"webrtc",
-                    r"(?:90|ninety)[\s-]*sec", r"reconnect|resume|restor|disconnect|connect again"],
+                    r"local network|\blan\b|same.{0,15}(?:network|wi-?fi)",
+                    r"low latency", r"reconnect|resume|restor|disconnect|connect again"],
         }
         for path, patterns in topics.items():
             body = " ".join(self.pages[path].main_text).lower()
             for pattern in patterns:
                 with self.subTest(path=path, topic=pattern):
                     self.assertRegex(body, pattern)
+
+    def test_setup_ends_with_pairing(self):
+        for path in ("", "en/"):
+            with self.subTest(path=path):
+                source = self.pages[path].source
+                steps = source.split('<ol class="steps">', 1)[1].split("</ol>", 1)[0]
+                self.assertEqual(steps.count("<li>"), 2)
 
     def test_homepage_phone_images(self):
         for path, phone in [("", "手机"), ("en/", "phone|handset")]:

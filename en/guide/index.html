@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>How to use your phone as a second monitor | SideScreen setup guide</title>
-  <meta name="description" content="Connect your phone as a second monitor over your local network. Check host requirements, pair the browser, move speaker notes to your phone and troubleshoot lag.">
+  <meta name="description" content="Use your phone as a second monitor on the same local network. Check host requirements, pair your browser with SideScreen and restore a dropped connection.">
   <meta name="theme-color" content="#faf9f4">
   <link rel="canonical" href="https://sidescrn.com/en/guide/">
   <link rel="alternate" hreflang="zh-CN" href="https://sidescrn.com/guide/">
@@ -15,7 +15,7 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="zh_CN">
   <meta property="og:title" content="How to use your phone as a second monitor | SideScreen setup guide">
-  <meta property="og:description" content="Connect your phone as a second monitor over your local network. Check host requirements, pair the browser, move speaker notes to your phone and troubleshoot lag.">
+  <meta property="og:description" content="Use your phone as a second monitor on the same local network. Check host requirements, pair your browser with SideScreen and restore a dropped connection.">
   <meta property="og:url" content="https://sidescrn.com/en/guide/">
   <meta property="og:image" content="https://sidescrn.com/assets/phone-display-social.jpg">
   <meta property="og:image:width" content="1200">
@@ -23,14 +23,14 @@
   <meta property="og:image:alt" content="A laptop showing presentation slides beside a phone showing speaker notes.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../../assets/brand-mark.png" type="image/png">
-  <link rel="stylesheet" href="../../assets/site.css?v=ee7a6796">
+  <link rel="stylesheet" href="../../assets/site.css?v=932f70d4">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "headline": "How to use your phone as a second monitor | SideScreen setup guide",
   "about": "SideScreen",
   "inLanguage": "en",
-  "description": "Connect your phone as a second monitor over your local network. Check host requirements, pair the browser, move speaker notes to your phone and troubleshoot lag.",
+  "description": "Use your phone as a second monitor on the same local network. Check host requirements, pair your browser with SideScreen and restore a dropped connection.",
   "url": "https://sidescrn.com/en/guide/",
   "image": "https://sidescrn.com/assets/phone-display-social.jpg"
 }</script>
@@ -56,7 +56,7 @@
   <header class="guide-intro">
     <a class="back" href="../">← Back to SideScreen</a>
     <h1>Use your phone as a second monitor</h1>
-    <p>Open SideScreen on the computer where it’s installed and connect your phone to the same local network. All your phone needs is a browser that supports WebRTC and H.264 decoding. The same steps work with a tablet or another computer.</p>
+    <p>Open SideScreen on the computer where it’s installed and connect your phone to the same local network. All your phone needs is a compatible browser. The same steps work with a tablet or another computer.</p>
   </header>
   <section class="guide-section" id="requirements">
     <h2>Prepare your host</h2>
@@ -65,20 +65,18 @@
       <dt>macOS 13 or later</dt>
       <dd>Allow SideScreen to record the screen in System Settings. On macOS 15 or later, also allow local network access. If SideScreen asks you to reopen it, quit from the menu bar and launch it again.</dd>
       <dt>Windows 10 21H2 or later</dt>
-      <dd>Run SideScreen in a local desktop session. Install Parsec Virtual Display Driver 0.45 and add FFmpeg 8.1 or later to your PATH. The FFmpeg build must include <code>gfxcapture</code> and <code>libx264</code>.</dd>
+      <dd>Run SideScreen in a local desktop session. Install Parsec Virtual Display Driver 0.45 and FFmpeg 8.1 or later. Add FFmpeg’s <code>bin</code> folder to your PATH.</dd>
       <dt>Linux on Wayland</dt>
-      <dd>You need PipeWire, GStreamer 1.22 or later, and a ScreenCast portal that offers the <code>VIRTUAL</code> source type. GNOME Wayland has been tested. Each time you add a display, select the virtual monitor in the desktop sharing dialog.</dd>
+      <dd>Use a Wayland desktop that supports sharing a virtual monitor, with PipeWire and GStreamer 1.22 or later installed. GNOME Wayland has been tested. Select the virtual monitor when the desktop asks what to share.</dd>
     </dl>
   </section>
   <section class="guide-section" id="pairing">
     <h2>Pair the two devices</h2>
     <ol>
-      <li>On the second device, scan the host’s QR code or open the full HTTPS address shown in SideScreen. If the host has several network interfaces, first select the address on the network both devices share.</li>
+      <li>On the second device, scan the host’s QR code or open the full address shown in SideScreen. If the host has several network interfaces, first select the address on the network both devices share.</li>
       <li>If the browser shows a certificate warning, open the certificate details. On the host, select <strong>Certificate fingerprint</strong>. Continue only if the two SHA-256 fingerprints match exactly. Allow local network access if your browser asks.</li>
       <li>In the browser, enter a device name, choose a landscape or portrait resolution, and select <strong>Request connection</strong>. Compare the six-digit code in the browser with the code in the host’s device list. If they match, select <strong>Allow</strong> on the host.</li>
     </ol>
-    <h3>Move a window to your new display</h3>
-    <p>Once you see the desktop on your phone, select <strong>Arrange displays</strong> on the host. If the phone sits to your right, place its display to the right of your main screen. Drag your speaker notes past the right edge and leave the slides on your computer. If Windows shows the same picture on both screens, choose <strong>Extend these displays</strong> in Windows display settings.</p>
   </section>
   <section class="guide-section" id="troubleshooting">
     <h2>Troubleshooting</h2>
@@ -86,11 +84,11 @@
       <dt>The QR code opens an unreachable address</dt>
       <dd>Guest Wi-Fi can isolate devices from one another. Connect both devices to a network that allows local connections. If the host has switched networks, scan the current QR code in SideScreen.</dd>
       <dt>The page opens, but no picture appears after approval</dt>
-      <dd>Check the device’s status on the host for a capture permission or virtual display error. The host firewall must allow SideScreen to receive TCP traffic on port 7443 and WebRTC traffic over UDP on your private network.</dd>
+      <dd>Check the device’s status on the host and allow screen recording if requested. If your desktop asks what to share, choose the virtual monitor. If your firewall blocked SideScreen, allow the app on your private network.</dd>
       <dt>The phone display lags behind my computer</dt>
-      <dd>Set the frame rate to <strong>Auto</strong> on the host’s device card so SideScreen can account for the phone’s decoding capabilities. If movement is still choppy, try a lower resolution the next time you pair. The RTT value measures network round-trip time. Capture, encoding and decoding also take time.</dd>
+      <dd>Set the frame rate to <strong>Auto</strong> on the host’s device card. If the picture is still choppy, choose a lower resolution on your phone the next time you pair.</dd>
       <dt>The network dropped. Can I recover my display?</dt>
-      <dd>Keep the original browser tab open. It retries automatically, and the host keeps the virtual display and its window layout for 90 seconds. After that, request a new connection.</dd>
+      <dd>Reconnect both devices to the same local network and keep the original tab open on your phone. The browser will try to reconnect. If it shows <strong>Request connection</strong> again, pair the devices again.</dd>
     </dl>
   </section>
 </article>

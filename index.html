@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SideScreen｜用手机、平板或电脑浏览器做无线副屏</title>
-  <meta name="description" content="出差演示或临时办公时，让手机、平板或备用电脑通过浏览器变成无线副屏。SideScreen 在同一局域网内用 WebRTC 低延迟传输，短暂断线后可恢复原来的窗口布局。">
+  <meta name="description" content="出差演示或临时办公时，让手机、平板或备用电脑通过浏览器变成无线副屏。SideScreen 在同一局域网内提供低延迟副屏体验，短暂断线后可恢复原来的窗口布局。">
   <meta name="theme-color" content="#faf9f4">
   <link rel="canonical" href="https://sidescrn.com/">
   <link rel="alternate" hreflang="zh-CN" href="https://sidescrn.com/">
@@ -15,7 +15,7 @@
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:title" content="SideScreen｜用手机、平板或电脑浏览器做无线副屏">
-  <meta property="og:description" content="出差演示或临时办公时，让手机、平板或备用电脑通过浏览器变成无线副屏。SideScreen 在同一局域网内用 WebRTC 低延迟传输，短暂断线后可恢复原来的窗口布局。">
+  <meta property="og:description" content="出差演示或临时办公时，让手机、平板或备用电脑通过浏览器变成无线副屏。SideScreen 在同一局域网内提供低延迟副屏体验，短暂断线后可恢复原来的窗口布局。">
   <meta property="og:url" content="https://sidescrn.com/">
   <meta property="og:image" content="https://sidescrn.com/assets/phone-display-social.jpg">
   <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
   <meta property="og:image:alt" content="笔记本显示日落主题幻灯片，旁边的手机横放在支架上，浏览器独立显示演讲提纲。">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/brand-mark.png" type="image/png">
-  <link rel="stylesheet" href="assets/site.css?v=ee7a6796">
+  <link rel="stylesheet" href="assets/site.css?v=932f70d4">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -44,7 +44,7 @@
     "zh-CN",
     "en"
   ],
-  "description": "出差演示或临时办公时，让手机、平板或备用电脑通过浏览器变成无线副屏。SideScreen 在同一局域网内用 WebRTC 低延迟传输，短暂断线后可恢复原来的窗口布局。",
+  "description": "出差演示或临时办公时，让手机、平板或备用电脑通过浏览器变成无线副屏。SideScreen 在同一局域网内提供低延迟副屏体验，短暂断线后可恢复原来的窗口布局。",
   "url": "https://sidescrn.com/",
   "image": "https://sidescrn.com/assets/phone-display-social.jpg"
 }</script>
@@ -87,7 +87,7 @@
     <section class="devices wrap" aria-labelledby="devices-title">
       <div class="device-story">
         <h2 id="devices-title">手边有什么屏，<span>就用什么屏。</span></h2>
-        <p>在电脑上运行 SideScreen，把一个窗口拖出主屏。另一台设备只需支持 WebRTC 和 H.264 的浏览器，就有一块独立桌面。</p>
+        <p>在电脑上运行 SideScreen，手机、平板或备用电脑就能在浏览器里显示独立的桌面。</p>
         <a class="text-link" href="guide/#requirements">查看主机要求 <span class="arrow" aria-hidden="true">→</span></a>
       </div>
       <ul class="device-list">
@@ -102,14 +102,12 @@
         <h2 id="performance-title">低延迟传输，断线自动恢复。</h2>
         <div class="performance-grid">
           <article>
-            <h3>局域网直连</h3>
-            <p class="spec" lang="en">WebRTC</p>
-            <p>窗口画面用 H.264 编码，直接发给副屏的浏览器播放。自动模式按设备能力选择采集帧率，最高可达 60 fps。实际流畅度取决于设备和网络。</p>
+            <h3>画面跟得上操作</h3>
+            <p>浏览提纲或编辑文档时，翻页、滚动和文字改动都会及时显示在副屏上。</p>
           </article>
           <article>
-            <h3>保留原来的桌面</h3>
-            <p class="spec">90 <small>秒</small></p>
-            <p>Wi-Fi 短暂中断时，浏览器保留最后一帧并自动重试。保留原标签页，90 秒内重连，就能接回同一块副屏和原来的窗口位置。</p>
+            <h3>重连后接着用</h3>
+            <p>Wi-Fi 短暂中断时，保持浏览器标签页打开。副屏会自动尝试重连，恢复后窗口还在原来的位置。</p>
           </article>
         </div>
       </div>
@@ -122,7 +120,6 @@
       <ol class="steps">
         <li><h3>打开主机应用</h3><p>在 Mac、Windows 或 Linux Wayland 电脑上运行 SideScreen，按工作台提示准备好主机。</p></li>
         <li><h3>用副屏浏览器配对</h3><p>两端连入同一局域网。在副屏扫码或打开工作台地址，首次连接时核对证书指纹，再对照六位配对码并在主机批准。</p></li>
-        <li><h3>把窗口拖过去</h3><p>在系统显示设置中安排两块屏幕的位置，再把提纲、文档或聊天窗口拖到副屏。</p></li>
       </ol>
     </section>
 
