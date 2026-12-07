@@ -15,7 +15,7 @@
 body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.65 var(--sans); -webkit-font-smoothing: antialiased; }
 a { color: inherit; text-decoration: none; }
 a:hover { color: var(--pine); }
-a:focus-visible, button:focus-visible { outline: 3px solid #3e83be; outline-offset: 4px; }
+a:focus-visible { outline: 3px solid #3e83be; outline-offset: 4px; }
 img { display: block; max-width: 100%; height: auto; }
 figure, h1, h2, h3, p { margin: 0; }
 .wrap { width: min(90%, 1280px); margin-inline: auto; }
@@ -49,15 +49,12 @@ html[lang="en"] .cover h1 { font-size: clamp(50px,4.7vw,78px); line-height: 1.01
 html[lang="en"] .cover h1 em { font-family: var(--display); font-weight: 500; font-style: italic; letter-spacing: -.05em; }
 .cover-lead { max-width: 43ch; font-size: clamp(16px,1.17vw,19px); line-height: 1.75; color: #dfebe2; }
 .cover-actions { gap: 10px 12px; flex-wrap: wrap; margin-top: clamp(24px,2.6vw,43px); }
-.cover-actions[hidden] { display: none; }
 #downloads { max-width: 32rem; }
 .cover-links { margin-top: 8px; column-gap: 24px; }
-.download-status:not(:empty) { margin-top: 12px; color: var(--lime); font-size: 14px; }
 .primary { flex: 1 0 auto; justify-content: center; font-family: inherit; cursor: pointer; border: 1px solid transparent; gap: 8px; min-height: 48px; padding: 10px 14px; border-radius: 5px; color: #153424; background: var(--lime); font-weight: 650; }
 .primary:hover { color: var(--ink); background: #e4ffbd; }
 .primary.secondary { border-color: #a5c2af; background: transparent; color: #fcfcf5; }
 .primary.secondary:hover { background: #234b3d; }
-.primary[aria-disabled="true"] { cursor: wait; opacity: .72; }
 .cover-link { color: #f4faf0; }
 .cover-link:hover { color: var(--lime); }
 .cover-photo { min-width: 0; min-height: clamp(390px,37vw,595px); position: relative; }
