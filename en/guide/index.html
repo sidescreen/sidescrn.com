@@ -3,36 +3,36 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SideScreen setup guide | Host requirements and browser pairing</title>
-  <meta name="description" content="Prepare your SideScreen host on macOS, Windows or Linux Wayland. Verify the certificate, pair your tablet browser and troubleshoot local display connections.">
-  <meta name="theme-color" content="#fafbf8">
-  <link rel="canonical" href="https://shihuili1218.github.io/sidescreen.com/en/guide/">
-  <link rel="alternate" hreflang="zh-CN" href="https://shihuili1218.github.io/sidescreen.com/guide/">
-  <link rel="alternate" hreflang="en" href="https://shihuili1218.github.io/sidescreen.com/en/guide/">
-  <link rel="alternate" hreflang="x-default" href="https://shihuili1218.github.io/sidescreen.com/guide/">
+  <title>How to use your phone as a second monitor | SideScreen setup guide</title>
+  <meta name="description" content="Connect your phone as a second monitor over your local network. Check host requirements, pair the browser, move speaker notes to your phone and troubleshoot lag.">
+  <meta name="theme-color" content="#faf9f4">
+  <link rel="canonical" href="https://sidescrn.com/en/guide/">
+  <link rel="alternate" hreflang="zh-CN" href="https://sidescrn.com/guide/">
+  <link rel="alternate" hreflang="en" href="https://sidescrn.com/en/guide/">
+  <link rel="alternate" hreflang="x-default" href="https://sidescrn.com/guide/">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="SideScreen">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="zh_CN">
-  <meta property="og:title" content="SideScreen setup guide | Host requirements and browser pairing">
-  <meta property="og:description" content="Prepare your SideScreen host on macOS, Windows or Linux Wayland. Verify the certificate, pair your tablet browser and troubleshoot local display connections.">
-  <meta property="og:url" content="https://shihuili1218.github.io/sidescreen.com/en/guide/">
-  <meta property="og:image" content="https://shihuili1218.github.io/sidescreen.com/assets/workspace-social.jpg">
+  <meta property="og:title" content="How to use your phone as a second monitor | SideScreen setup guide">
+  <meta property="og:description" content="Connect your phone as a second monitor over your local network. Check host requirements, pair the browser, move speaker notes to your phone and troubleshoot lag.">
+  <meta property="og:url" content="https://sidescrn.com/en/guide/">
+  <meta property="og:image" content="https://sidescrn.com/assets/phone-display-social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="A laptop and tablet showing artwork and a separate image gallery">
+  <meta property="og:image:alt" content="A laptop showing presentation slides beside a phone showing speaker notes.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../../assets/brand-mark.png" type="image/png">
-  <link rel="stylesheet" href="../../assets/site.css">
+  <link rel="stylesheet" href="../../assets/site.css?v=ee7a6796">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "headline": "SideScreen setup guide | Host requirements and browser pairing",
+  "headline": "How to use your phone as a second monitor | SideScreen setup guide",
   "about": "SideScreen",
   "inLanguage": "en",
-  "description": "Prepare your SideScreen host on macOS, Windows or Linux Wayland. Verify the certificate, pair your tablet browser and troubleshoot local display connections.",
-  "url": "https://shihuili1218.github.io/sidescreen.com/en/guide/",
-  "image": "https://shihuili1218.github.io/sidescreen.com/assets/workspace-social.jpg"
+  "description": "Connect your phone as a second monitor over your local network. Check host requirements, pair the browser, move speaker notes to your phone and troubleshoot lag.",
+  "url": "https://sidescrn.com/en/guide/",
+  "image": "https://sidescrn.com/assets/phone-display-social.jpg"
 }</script>
 </head>
 <body>
@@ -42,6 +42,7 @@
       <a class="brand" href="../" aria-label="SideScreen home"><img src="../../assets/brand-mark.png" width="35" height="35" alt="">SideScreen</a>
       <nav class="navigation" aria-label="Main navigation">
         <a href="../#how">How it works</a>
+        <a href="../#performance">Performance</a>
         <a href="../#plans">Plans</a>
       </nav>
       <div class="tools">
@@ -54,8 +55,8 @@
 <article class="guide wrap">
   <header class="guide-intro">
     <a class="back" href="../">← Back to SideScreen</a>
-    <h1>Connect your first display</h1>
-    <p>This guide is for computers with SideScreen already installed. A public installer is not yet available. Open SideScreen on your host computer and connect your tablet, phone, or second computer to the same local network. The second device needs a browser that supports WebRTC and H.264 decoding.</p>
+    <h1>Use your phone as a second monitor</h1>
+    <p>Open SideScreen on the computer where it’s installed and connect your phone to the same local network. All your phone needs is a browser that supports WebRTC and H.264 decoding. The same steps work with a tablet or another computer.</p>
   </header>
   <section class="guide-section" id="requirements">
     <h2>Prepare your host</h2>
@@ -77,7 +78,7 @@
       <li>In the browser, enter a device name, choose a landscape or portrait resolution, and select <strong>Request connection</strong>. Compare the six-digit code in the browser with the code in the host’s device list. If they match, select <strong>Allow</strong> on the host.</li>
     </ol>
     <h3>Move a window to your new display</h3>
-    <p>Once the desktop appears, select <strong>Arrange displays</strong> on the host. Position the new display to match your desk, then drag a window past that edge of the host screen. If Windows shows the same picture on both screens, choose <strong>Extend these displays</strong> in Windows display settings.</p>
+    <p>Once you see the desktop on your phone, select <strong>Arrange displays</strong> on the host. If the phone sits to your right, place its display to the right of your main screen. Drag your speaker notes past the right edge and leave the slides on your computer. If Windows shows the same picture on both screens, choose <strong>Extend these displays</strong> in Windows display settings.</p>
   </section>
   <section class="guide-section" id="troubleshooting">
     <h2>Troubleshooting</h2>
@@ -86,6 +87,8 @@
       <dd>Guest Wi-Fi can isolate devices from one another. Connect both devices to a network that allows local connections. If the host has switched networks, scan the current QR code in SideScreen.</dd>
       <dt>The page opens, but no picture appears after approval</dt>
       <dd>Check the device’s status on the host for a capture permission or virtual display error. The host firewall must allow SideScreen to receive TCP traffic on port 7443 and WebRTC traffic over UDP on your private network.</dd>
+      <dt>The phone display lags behind my computer</dt>
+      <dd>Set the frame rate to <strong>Auto</strong> on the host’s device card so SideScreen can account for the phone’s decoding capabilities. If movement is still choppy, try a lower resolution the next time you pair. The RTT value measures network round-trip time. Capture, encoding and decoding also take time.</dd>
       <dt>The network dropped. Can I recover my display?</dt>
       <dd>Keep the original browser tab open. It retries automatically, and the host keeps the virtual display and its window layout for 90 seconds. After that, request a new connection.</dd>
     </dl>

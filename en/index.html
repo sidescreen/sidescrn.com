@@ -3,27 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SideScreen | Use a tablet, phone or computer as a wireless second monitor</title>
-  <meta name="description" content="Turn a tablet, phone or spare computer into a wireless second monitor over your local network. Extend macOS, Windows or Linux Wayland to a browser, with one display free.">
-  <meta name="theme-color" content="#fafbf8">
-  <link rel="canonical" href="https://shihuili1218.github.io/sidescreen.com/en/">
-  <link rel="alternate" hreflang="zh-CN" href="https://shihuili1218.github.io/sidescreen.com/">
-  <link rel="alternate" hreflang="en" href="https://shihuili1218.github.io/sidescreen.com/en/">
-  <link rel="alternate" hreflang="x-default" href="https://shihuili1218.github.io/sidescreen.com/">
+  <title>SideScreen | Turn your phone, tablet or spare computer into a second monitor</title>
+  <meta name="description" content="Need a second monitor on the go? Extend your desktop to a phone, tablet or spare computer through its browser. SideScreen streams over your local network with low latency and automatic reconnection.">
+  <meta name="theme-color" content="#faf9f4">
+  <link rel="canonical" href="https://sidescrn.com/en/">
+  <link rel="alternate" hreflang="zh-CN" href="https://sidescrn.com/">
+  <link rel="alternate" hreflang="en" href="https://sidescrn.com/en/">
+  <link rel="alternate" hreflang="x-default" href="https://sidescrn.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="SideScreen">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="zh_CN">
-  <meta property="og:title" content="SideScreen | Use a tablet, phone or computer as a wireless second monitor">
-  <meta property="og:description" content="Turn a tablet, phone or spare computer into a wireless second monitor over your local network. Extend macOS, Windows or Linux Wayland to a browser, with one display free.">
-  <meta property="og:url" content="https://shihuili1218.github.io/sidescreen.com/en/">
-  <meta property="og:image" content="https://shihuili1218.github.io/sidescreen.com/assets/workspace-social.jpg">
+  <meta property="og:title" content="SideScreen | Turn your phone, tablet or spare computer into a second monitor">
+  <meta property="og:description" content="Need a second monitor on the go? Extend your desktop to a phone, tablet or spare computer through its browser. SideScreen streams over your local network with low latency and automatic reconnection.">
+  <meta property="og:url" content="https://sidescrn.com/en/">
+  <meta property="og:image" content="https://sidescrn.com/assets/phone-display-social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="A laptop and tablet showing artwork and a separate image gallery">
+  <meta property="og:image:alt" content="A laptop shows a sunset slide while a phone on a stand displays the speaker’s notes in its browser.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/brand-mark.png" type="image/png">
-  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/site.css?v=ee7a6796">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -44,9 +44,9 @@
     "zh-CN",
     "en"
   ],
-  "description": "Turn a tablet, phone or spare computer into a wireless second monitor over your local network. Extend macOS, Windows or Linux Wayland to a browser, with one display free.",
-  "url": "https://shihuili1218.github.io/sidescreen.com/en/",
-  "image": "https://shihuili1218.github.io/sidescreen.com/assets/workspace-social.jpg"
+  "description": "Need a second monitor on the go? Extend your desktop to a phone, tablet or spare computer through its browser. SideScreen streams over your local network with low latency and automatic reconnection.",
+  "url": "https://sidescrn.com/en/",
+  "image": "https://sidescrn.com/assets/phone-display-social.jpg"
 }</script>
 </head>
 <body>
@@ -56,6 +56,7 @@
       <a class="brand" href="./" aria-label="SideScreen home"><img src="../assets/brand-mark.png" width="35" height="35" alt="">SideScreen</a>
       <nav class="navigation" aria-label="Main navigation">
         <a href="./#how">How it works</a>
+        <a href="./#performance">Performance</a>
         <a href="./#plans">Plans</a>
       </nav>
       <div class="tools">
@@ -65,51 +66,70 @@
     </div>
   </header>
   <main id="main">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">Wireless extended display</p>
-        <h1 id="hero-title">Your tablet,<em>a second screen.</em></h1>
-        <p class="lead">Drag a window from your computer onto a tablet, phone or spare laptop. Connect both to the same local network and open a browser on the second device.</p>
-        <div class="actions">
-          <a class="button" href="guide/">Read the setup guide <span class="arrow" aria-hidden="true">→</span></a>
-          <a class="text-link" href="#how">How it works <span class="arrow" aria-hidden="true">↓</span></a>
+    <section class="cover" aria-labelledby="hero-title">
+      <div class="cover-inner">
+        <div class="cover-copy">
+          <p class="category">Wireless browser display</p>
+          <h1 id="hero-title">Need a second screen?<em>Use your phone.</em></h1>
+          <p class="cover-lead">Presenting on the go? Put your notes on your phone. A tablet or spare computer works too. Connect it to the same local network as your host and open a compatible browser.</p>
+          <div class="cover-actions">
+            <a class="primary" href="guide/">Read the setup guide <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="cover-link" href="#performance">Latency &amp; stability <span class="arrow" aria-hidden="true">↓</span></a>
+          </div>
         </div>
-        <div class="platforms"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="12" rx="1.5"/><path d="M2 19h20l-2-3H4Z"/></svg> <span>macOS</span><i></i><span>Windows</span><i></i><span>Linux Wayland</span></div>
+        <figure class="cover-photo">
+          <img src="../assets/phone-display.webp" width="1536" height="1024" fetchpriority="high" alt="A laptop shows a sunset slide while a phone on a stand displays the speaker’s notes in its browser.">
+          <figcaption><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M10 5h4m-3.5 14h3"/></svg> Phone display · Speaker notes</figcaption>
+        </figure>
       </div>
-      <figure class="scene">
-        <img src="../assets/workspace.webp" width="1536" height="1024" fetchpriority="high" alt="A laptop displays blue artwork while a tablet beside it shows a separate gallery of thumbnails">
-        <figcaption class="legend"><span class="legend-item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="12" rx="1.5"/><path d="M2 19h20l-2-3H4Z"/></svg> Host desktop</span><span class="legend-line" aria-hidden="true"></span><span class="legend-item"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="M18.5 11v2"/></svg> Browser display</span></figcaption>
-      </figure>
     </section>
-    <section class="how" id="how" aria-labelledby="how-title">
+
+    <section class="devices wrap" aria-labelledby="devices-title">
+      <div class="device-story">
+        <h2 id="devices-title">Use the screen<span>you have with you.</span></h2>
+        <p>Run SideScreen on the host and drag a window off the edge of its desktop. Any device with a browser that supports WebRTC and H.264 can show that separate display.</p>
+        <a class="text-link" href="guide/#requirements">Check host requirements <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <ul class="device-list">
+              <li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M10 5h4m-3.5 14h3"/></svg><div><h3>Phone for a presentation</h3><p>Keep your talking points on the phone and the slides on your laptop.</p></div></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M18.5 10.5v3"/></svg><div><h3>Tablet for reference</h3><p>Stand your tablet upright for reference material while you write on the main screen.</p></div></li>
+              <li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="2" y="3.5" width="20" height="14" rx="1.5"/><path d="M8 21h8m-4-3.5V21"/></svg><div><h3>Spare computer at your desk</h3><p>Open a full-screen preview on the spare computer and keep editing on the host.</p></div></li>
+      </ul>
+    </section>
+
+    <section class="performance" id="performance" aria-labelledby="performance-title">
       <div class="wrap">
-        <div class="section-top">
-          <h2 id="how-title">Connect in three steps</h2>
-          <a class="text-link" href="guide/#requirements">Check host requirements <span class="arrow" aria-hidden="true">→</span></a>
+        <h2 id="performance-title">Low latency. Automatic recovery.</h2>
+        <div class="performance-grid">
+          <article>
+            <h3>Direct local connection</h3>
+            <p class="spec" lang="en">WebRTC</p>
+            <p>SideScreen sends H.264 video straight to the browser on your local network. Automatic mode targets up to 60 fps according to the device’s capabilities. Actual frame rate depends on the device and network.</p>
+          </article>
+          <article>
+            <h3>Keep your window layout</h3>
+            <p class="spec">90 <small>seconds</small></p>
+            <p>If Wi-Fi drops, the browser holds the last frame and automatically retries. Keep the original tab open. Reconnect within 90 seconds to recover the same display with your windows in place.</p>
+          </article>
         </div>
-        <ol class="steps">
-          <li>
-            <div class="diagram" aria-hidden="true"><div class="mini-window"><div class="window-bar"><i></i><i></i><i></i></div><div class="mini-body"><img src="../assets/brand-mark.png" width="34" height="34" alt=""><i class="bars"></i></div></div></div>
-            <h3>Open the host app</h3>
-            <p>Open SideScreen on your computer and grant the requested permissions. The app shows a local address and a QR code.</p>
-          </li>
-          <li>
-            <div class="diagram" aria-hidden="true"><div class="pairing-icon"><b>4</b><b>8</b><b>2</b><b>6</b><b>1</b><b>5</b></div></div>
-            <h3>Pair in the browser</h3>
-            <p>Scan the QR code or open the address on the second device. Verify the certificate on first use, match the six-digit codes and approve on the host.</p>
-          </li>
-          <li>
-            <div class="diagram" aria-hidden="true"><div class="screens"><div class="monitor"><i class="window-tile"></i></div><div class="tablet"><i class="window-tile"></i></div></div></div>
-            <h3>Move a window across</h3>
-            <p>Arrange the displays in system settings, then move notes, chat or a preview onto the new desktop. Use it in landscape or portrait.</p>
-          </li>
-        </ol>
       </div>
     </section>
+
+    <section class="setup wrap" id="how" aria-labelledby="how-title">
+      <div class="section-top"><h2 id="how-title">Connect your first display</h2>
+        <a class="text-link" href="guide/#pairing">Full pairing instructions <span class="arrow" aria-hidden="true">→</span></a>
+      </div>
+      <ol class="steps">
+        <li><h3>Open the host app</h3><p>Run SideScreen on a Mac, Windows or Linux Wayland computer. Follow the prompts to prepare the host.</p></li>
+        <li><h3>Pair in the browser</h3><p>Join the same local network. Scan the QR code or open the host address. On first use, verify the certificate fingerprint, then match the six-digit codes and approve on the host.</p></li>
+        <li><h3>Move a window across</h3><p>Arrange the two displays in system settings. Drag your notes, a document or a chat window onto the new desktop.</p></li>
+      </ol>
+    </section>
+
     <section class="plans wrap" id="plans" aria-labelledby="plans-title">
       <div class="plans-intro">
         <h2 id="plans-title">Free and Premium</h2>
-        <p>Connect one extra display for free. For more displays or touch input, open Premium in the host app.</p>
+        <p>Use one extra display for free. Open Premium in the host app for touch input or multiple displays at once.</p>
       </div>
       <div>
         <table aria-labelledby="plans-title">
@@ -120,7 +140,7 @@
             <tr><th scope="row">Price</th><td>Free</td><td>9.9 USDT, one time</td></tr>
           </tbody>
         </table>
-        <p class="footnote">Each purchase covers two registered hosts. The operating system and display driver determine how many displays each host can run.</p>
+        <p class="footnote">A purchase covers two hosts. Community Premium is free for one host after an application is approved in the app. The operating system and display driver determine the display limit.</p>
       </div>
     </section>
   </main>

@@ -3,36 +3,36 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SideScreen 连接指南｜主机要求、浏览器配对与副屏设置</title>
-  <meta name="description" content="在 macOS、Windows 或 Linux Wayland 上准备 SideScreen 主机，核对证书和六位配对码，将平板浏览器连接为独立副屏，并排查局域网连接问题。">
-  <meta name="theme-color" content="#fafbf8">
-  <link rel="canonical" href="https://shihuili1218.github.io/sidescreen.com/guide/">
-  <link rel="alternate" hreflang="zh-CN" href="https://shihuili1218.github.io/sidescreen.com/guide/">
-  <link rel="alternate" hreflang="en" href="https://shihuili1218.github.io/sidescreen.com/en/guide/">
-  <link rel="alternate" hreflang="x-default" href="https://shihuili1218.github.io/sidescreen.com/guide/">
+  <title>SideScreen 连接指南｜用手机浏览器扩展电脑桌面</title>
+  <meta name="description" content="用手机浏览器临时充当电脑副屏。查看 SideScreen 主机要求，按步骤通过局域网扫码配对，把演讲提纲拖到手机上，并排查画面卡顿或断线问题。">
+  <meta name="theme-color" content="#faf9f4">
+  <link rel="canonical" href="https://sidescrn.com/guide/">
+  <link rel="alternate" hreflang="zh-CN" href="https://sidescrn.com/guide/">
+  <link rel="alternate" hreflang="en" href="https://sidescrn.com/en/guide/">
+  <link rel="alternate" hreflang="x-default" href="https://sidescrn.com/guide/">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="SideScreen">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
-  <meta property="og:title" content="SideScreen 连接指南｜主机要求、浏览器配对与副屏设置">
-  <meta property="og:description" content="在 macOS、Windows 或 Linux Wayland 上准备 SideScreen 主机，核对证书和六位配对码，将平板浏览器连接为独立副屏，并排查局域网连接问题。">
-  <meta property="og:url" content="https://shihuili1218.github.io/sidescreen.com/guide/">
-  <meta property="og:image" content="https://shihuili1218.github.io/sidescreen.com/assets/workspace-social.jpg">
+  <meta property="og:title" content="SideScreen 连接指南｜用手机浏览器扩展电脑桌面">
+  <meta property="og:description" content="用手机浏览器临时充当电脑副屏。查看 SideScreen 主机要求，按步骤通过局域网扫码配对，把演讲提纲拖到手机上，并排查画面卡顿或断线问题。">
+  <meta property="og:url" content="https://sidescrn.com/guide/">
+  <meta property="og:image" content="https://sidescrn.com/assets/phone-display-social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="主机与平板分别显示作品与缩略图">
+  <meta property="og:image:alt" content="笔记本显示演示文稿，旁边的手机显示演讲提纲。">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/brand-mark.png" type="image/png">
-  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/site.css?v=ee7a6796">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "headline": "SideScreen 连接指南｜主机要求、浏览器配对与副屏设置",
+  "headline": "SideScreen 连接指南｜用手机浏览器扩展电脑桌面",
   "about": "SideScreen",
   "inLanguage": "zh-CN",
-  "description": "在 macOS、Windows 或 Linux Wayland 上准备 SideScreen 主机，核对证书和六位配对码，将平板浏览器连接为独立副屏，并排查局域网连接问题。",
-  "url": "https://shihuili1218.github.io/sidescreen.com/guide/",
-  "image": "https://shihuili1218.github.io/sidescreen.com/assets/workspace-social.jpg"
+  "description": "用手机浏览器临时充当电脑副屏。查看 SideScreen 主机要求，按步骤通过局域网扫码配对，把演讲提纲拖到手机上，并排查画面卡顿或断线问题。",
+  "url": "https://sidescrn.com/guide/",
+  "image": "https://sidescrn.com/assets/phone-display-social.jpg"
 }</script>
 </head>
 <body>
@@ -42,6 +42,7 @@
       <a class="brand" href="../" aria-label="SideScreen 首页"><img src="../assets/brand-mark.png" width="35" height="35" alt="">SideScreen</a>
       <nav class="navigation" aria-label="主导航">
         <a href="../#how">工作原理</a>
+        <a href="../#performance">传输体验</a>
         <a href="../#plans">方案</a>
       </nav>
       <div class="tools">
@@ -54,8 +55,8 @@
 <article class="guide wrap">
   <header class="guide-intro">
     <a class="back" href="../">← 返回 SideScreen 首页</a>
-    <h1>连接第一块副屏</h1>
-    <p>本指南适用于已安装 SideScreen 的主机。公开安装包尚未发布。在主机上打开 SideScreen，把平板、手机或另一台电脑连入同一局域网。副屏设备只需一个支持 WebRTC 和 H.264 解码的浏览器。</p>
+    <h1>把手机连成电脑副屏</h1>
+    <p>在装有 SideScreen 的电脑上打开应用，让手机和电脑连入同一局域网。手机只需一个支持 WebRTC 和 H.264 解码的浏览器。平板和另一台电脑也可以按同样的步骤接入。</p>
   </header>
   <section class="guide-section" id="requirements">
     <h2>检查主机环境</h2>
@@ -77,7 +78,7 @@
       <li>在浏览器填写设备名称，选择横屏或竖屏分辨率，点「申请连接」。比较浏览器与主机设备列表上的六位配对码，确认相同后在主机点「允许」。</li>
     </ol>
     <h3>把窗口移到副屏</h3>
-    <p>看到桌面后，在工作台点「屏幕排列」，把副屏放到与实物一致的位置，再将窗口拖过对应的屏幕边缘。若 Windows 显示相同的画面，在系统显示设置中选择「扩展这些显示器」。</p>
+    <p>手机出现桌面后，在工作台点「屏幕排列」。例如，手机摆在电脑右侧，就把副屏排在主屏右边。将演讲提纲的窗口拖过主屏右边缘，幻灯片就可以留在电脑上。若 Windows 显示相同的画面，在系统显示设置中选择「扩展这些显示器」。</p>
   </section>
   <section class="guide-section" id="troubleshooting">
     <h2>连接问题</h2>
@@ -86,6 +87,8 @@
       <dd>访客 Wi-Fi 可能隔离同网设备。将两台设备接入允许彼此访问的局域网。若主机更换了 Wi-Fi 或网线，重新扫描工作台当前的二维码。</dd>
       <dt>网页能打开，批准后没有画面</dt>
       <dd>查看主机设备行的提示，确认录屏权限和虚拟显示器已就绪。主机防火墙需允许 SideScreen 在专用网络接收 TCP 7443 和 WebRTC 的 UDP 流量。</dd>
+      <dt>手机上的画面跟不上操作</dt>
+      <dd>先在主机的设备卡片把帧率设为「自动」，让 SideScreen 按手机的解码能力选择帧率。如果画面仍不流畅，下次配对时可选较低的分辨率。卡片中的 RTT 是网络往返时间，实际显示还需要采集、编码和解码。</dd>
       <dt>短暂断网后怎样恢复？</dt>
       <dd>保留原浏览器标签页。SideScreen 会自动重试，主机为这块虚拟屏和窗口布局保留 90 秒。超过这段时间，需要重新申请连接。</dd>
     </dl>

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shihuili1218.github.io/sidescreen.com/sitemap.xml
+Sitemap: https://sidescrn.com/sitemap.xml

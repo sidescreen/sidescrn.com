@@ -14,11 +14,27 @@ class Page(HTMLParser):
     def __init__(self, path):
         super().__init__()
         self.tags = []
+        self.main_text = []
+        self.main_images = []
+        self.in_main = False
         self.source = path.read_text()
         self.feed(self.source)
 
     def handle_starttag(self, tag, attrs):
-        self.tags.append((tag, dict(attrs)))
+        attrs = dict(attrs)
+        self.tags.append((tag, attrs))
+        if tag == "main":
+            self.in_main = True
+        if self.in_main and tag == "img" and attrs.get("alt"):
+            self.main_images.append(attrs)
+
+    def handle_endtag(self, tag):
+        if tag == "main":
+            self.in_main = False
+
+    def handle_data(self, data):
+        if self.in_main:
+            self.main_text.append(data.strip())
 
     def find(self, tag, **attrs):
         return [node for name, node in self.tags
@@ -29,7 +45,34 @@ class SiteTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.pages = {path: Page(ROOT / path / "index.html") for path in PAGES}
-        cls.base = cls.pages[""].find("link", rel="canonical")[0]["href"]
+        cls.base = "https://" + (ROOT / "CNAME").read_text().strip() + "/"
+
+    def test_homepage_content(self):
+        topics = {
+            "": [r"浏览器", r"手机", r"临时|应急|偶尔|需要时|随手|出差",
+                 r"局域网|同一.{0,12}网络|同一.{0,12}wi-?fi", r"webrtc",
+                 r"(?:90|九十)\s*秒", r"重连|恢复|重新连|接回|断线|断开"],
+            "en/": [r"browser", r"phone|handset", r"temporar|in a pinch|when(?:ever)? you need|on the go|occasional|on demand",
+                    r"local network|\blan\b|same.{0,15}(?:network|wi-?fi)", r"webrtc",
+                    r"(?:90|ninety)[\s-]*sec", r"reconnect|resume|restor|disconnect|connect again"],
+        }
+        for path, patterns in topics.items():
+            body = " ".join(self.pages[path].main_text).lower()
+            for pattern in patterns:
+                with self.subTest(path=path, topic=pattern):
+                    self.assertRegex(body, pattern)
+
+    def test_homepage_phone_images(self):
+        for path, phone in [("", "手机"), ("en/", "phone|handset")]:
+            page = self.pages[path]
+            with self.subTest(path=path, image="hero"):
+                hero = page.main_images[0]
+                self.assertTrue(urljoin(self.base + path, hero["src"]).startswith(self.base + "assets/phone-display"))
+                self.assertRegex(hero["alt"].lower(), phone)
+            with self.subTest(path=path, image="social"):
+                image = page.find("meta", property="og:image")[0]["content"]
+                self.assertTrue(image.startswith(self.base + "assets/phone-display"))
+                self.assertRegex(page.find("meta", property="og:image:alt")[0]["content"].lower(), phone)
 
     def test_sitemap(self):
         self.assertTrue(self.base.startswith("https://") and self.base.endswith("/"))
