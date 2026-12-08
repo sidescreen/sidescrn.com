@@ -4,6 +4,12 @@
   font-weight: 100 1000;
   font-display: swap;
 }
+@font-face {
+  font-family: "Noto Serif SC Headline";
+  src: url("noto-serif-sc-headline.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
 :root {
   color-scheme: light;
   --paper: #faf9f6;
@@ -51,8 +57,13 @@ h3 { font-size: clamp(21px, 1.65vw, 26px); font-weight: 560; line-height: 1.32; 
 }
 .cover h1 { font-weight: 510; font-size: clamp(54px, 5.65vw, 91px); line-height: 1.04; letter-spacing: -.065em; }
 .cover h1 em { display: block; color: var(--accent); font: italic 400 1.04em/1.08 var(--display); letter-spacing: -.055em; }
-.cover h1:lang(zh-CN) { line-height: 1.17; }
-.cover h1 em:lang(zh-CN) { font-style: normal; line-height: 1.14; }
+.cover h1:lang(zh-CN) {
+  font: 520 clamp(3.25rem, 2rem + 4.8vw, 6.25rem)/1.16 "Noto Serif SC Headline", "Songti SC", SimSun, serif;
+  letter-spacing: .005em;
+}
+.hero-opening { display: block; margin-bottom: .13em; font-size: .66em; font-weight: 430; line-height: 1.25; letter-spacing: .035em; }
+.cover h1 em:lang(zh-CN) { display: inline; font: inherit; font-weight: 600; letter-spacing: inherit; }
+.hero-punctuation { font-size: .65em; }
 .cover-summary { max-width: 28rem; }
 .cover-lead { max-width: 43ch; font-size: clamp(17px, 1.32vw, 21px); line-height: 1.6; color: var(--muted); text-wrap: pretty; }
 .cover-actions { flex-wrap: wrap; gap: 8px 12px; margin-top: clamp(20px, 1.9vw, 30px); }
