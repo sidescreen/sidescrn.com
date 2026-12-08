@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SideScreen｜用手机、平板或电脑浏览器做无线副屏</title>
   <meta name="description" content="出差演示或临时办公时，让手机、平板或备用电脑通过浏览器变成无线副屏。SideScreen 在同一局域网内提供低延迟副屏体验，短暂断线后可恢复原来的窗口布局。">
-  <meta name="theme-color" content="#faf9f4">
+  <meta name="theme-color" content="#faf9f6">
   <link rel="canonical" href="https://sidescrn.com/">
   <link rel="alternate" hreflang="zh-CN" href="https://sidescrn.com/">
   <link rel="alternate" hreflang="en" href="https://sidescrn.com/en/">
@@ -17,14 +17,14 @@
   <meta property="og:title" content="SideScreen｜用手机、平板或电脑浏览器做无线副屏">
   <meta property="og:description" content="出差演示或临时办公时，让手机、平板或备用电脑通过浏览器变成无线副屏。SideScreen 在同一局域网内提供低延迟副屏体验，短暂断线后可恢复原来的窗口布局。">
   <meta property="og:url" content="https://sidescrn.com/">
-  <meta property="og:image" content="https://sidescrn.com/assets/phone-display-social.jpg">
+  <meta property="og:image" content="https://sidescrn.com/assets/phone-display-studio-social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="笔记本显示日落主题幻灯片，旁边的手机横放在支架上，浏览器独立显示演讲提纲。">
+  <meta property="og:image:alt" content="笔记本显示沙丘主题的幻灯片，旁边的手机横屏显示演讲提纲。">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/brand-mark.png" type="image/png">
-  <link rel="stylesheet" href="assets/site.css?v=47b61644fa7c">
-  <link rel="stylesheet" href="assets/closing.css?v=47c4bc857111">
+  <link rel="stylesheet" href="assets/site.css?v=b41388790127">
+  <link rel="stylesheet" href="assets/closing.css?v=5abfa7d5ff8f">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -41,7 +41,7 @@
   ],
   "description": "出差演示或临时办公时，让手机、平板或备用电脑通过浏览器变成无线副屏。SideScreen 在同一局域网内提供低延迟副屏体验，短暂断线后可恢复原来的窗口布局。",
   "url": "https://sidescrn.com/",
-  "image": "https://sidescrn.com/assets/phone-display-social.jpg"
+  "image": "https://sidescrn.com/assets/phone-display-studio-social.jpg"
 }</script>
 </head>
 <body>
@@ -50,6 +50,7 @@
     <div class="mast-inner wrap">
       <a class="brand" href="./" aria-label="SideScreen 首页"><img src="assets/brand-mark.png" width="35" height="35" alt="">SideScreen</a>
       <nav class="navigation" aria-label="主导航">
+        <a href="./#devices">使用场景</a>
         <a href="./#performance">传输体验</a>
       </nav>
       <div class="tools">
@@ -59,44 +60,51 @@
     </div>
   </header>
   <main id="main">
-    <section class="cover" aria-labelledby="hero-title">
-      <div class="cover-inner">
-        <div class="cover-copy">
-          <p class="category">浏览器无线副屏</p>
-          <h1 id="hero-title">急需一块副屏？<em>拿出手机。</em></h1>
-          <p class="cover-lead">出差、开会，手边的手机、平板或备用电脑都能当副屏。和主机连入同一局域网，副屏只需打开兼容的浏览器。</p>
-          <div class="cover-actions" id="downloads">
-            <a class="primary" href="https://github.com/sidescreen/sidescrn.com/releases/latest/download/SideScreen-Windows-x86_64.exe">下载 Windows x64 版 <span class="arrow" aria-hidden="true">↓</span></a>
-            <a class="primary secondary" href="https://github.com/sidescreen/sidescrn.com/releases/latest/download/SideScreen-Linux-x86_64.tar.gz">下载 Linux x64 版 <span class="arrow" aria-hidden="true">↓</span></a>
-          </div>
-          <div class="cover-actions cover-links">
-            <a class="cover-link" href="guide/">查看连接指南 <span class="arrow" aria-hidden="true">→</span></a>
-            <a class="cover-link" href="#performance">低延迟与稳定性 <span class="arrow" aria-hidden="true">↓</span></a>
+    <section class="cover wrap" aria-labelledby="hero-title">
+      <div class="cover-copy">
+        <h1 id="hero-title">手边的手机， <em>就是副屏。</em></h1>
+        <div class="cover-summary">
+          <p class="cover-lead">在电脑上运行 SideScreen，再用同一局域网里的手机、平板或备用电脑打开浏览器，就能扩展桌面。</p>
+          <div class="cover-actions" id="downloads" role="group" aria-label="下载 SideScreen">
+            <a class="primary" href="https://github.com/sidescreen/sidescrn.com/releases/latest/download/SideScreen-Windows-x86_64.exe" aria-label="下载 Windows x64 版"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Windows x64</a>
+            <a class="primary secondary" href="https://github.com/sidescreen/sidescrn.com/releases/latest/download/SideScreen-Linux-x86_64.tar.gz" aria-label="下载 Linux x64 版"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Linux x64</a>
           </div>
         </div>
-        <figure class="cover-photo">
-          <img src="assets/phone-display.webp" width="1536" height="1024" fetchpriority="high" alt="笔记本显示日落主题幻灯片，旁边的手机横放在支架上，浏览器独立显示演讲提纲。">
-          <figcaption><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M10 5h4m-3.5 14h3"/></svg> 手机副屏 · 演讲提纲</figcaption>
-        </figure>
       </div>
+      <figure class="cover-photo">
+        <img src="assets/phone-display-studio.webp" width="1939" height="811" fetchpriority="high" alt="笔记本显示沙丘主题的幻灯片，旁边的手机横屏显示演讲提纲。">
+        <figcaption>电脑放映幻灯片，手机显示演讲提纲。</figcaption>
+      </figure>
     </section>
 
     <section class="devices wrap" id="devices" aria-labelledby="devices-title">
       <div class="device-story">
-        <h2 id="devices-title">手边有什么屏，<span>就用什么屏。</span></h2>
-        <p>在电脑上运行 SideScreen，手机、平板或备用电脑就能在浏览器里显示独立的桌面。</p>
+        <h2 id="devices-title">用手边的屏幕。</h2>
+        <p>出差演示、临时办公，或在自己的工位上，把另一个窗口放到手边的屏幕。</p>
         <a class="text-link" href="guide/#requirements">查看主机要求 <span class="arrow" aria-hidden="true">→</span></a>
       </div>
       <ul class="device-list">
-              <li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M10 5h4m-3.5 14h3"/></svg><div><h3>临时演示，用手机</h3><p>把提纲放到手机上，笔记本留给听众看幻灯片。</p></div></li>
-              <li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M18.5 10.5v3"/></svg><div><h3>出门办公，用平板</h3><p>竖起平板查资料，电脑上的文档始终留在眼前。</p></div></li>
-              <li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="2" y="3.5" width="20" height="14" rx="1.5"/><path d="M8 21h8m-4-3.5V21"/></svg><div><h3>固定工位，用备用电脑</h3><p>让另一台电脑全屏显示预览，主屏继续编辑。</p></div></li>
+        <li>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
+          <h3>手机</h3>
+          <p>讲稿留在手机上，电脑给听众放幻灯片。</p>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M18.5 10.5v3"/></svg>
+          <h3>平板</h3>
+          <p>在平板上查资料，电脑上的文档始终在眼前。</p>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="3.5" width="20" height="14" rx="1.5"/><path d="M8 21h8m-4-3.5V21"/></svg>
+          <h3>备用电脑</h3>
+          <p>让另一台电脑全屏显示预览，主屏继续编辑。</p>
+        </li>
       </ul>
     </section>
 
     <section class="performance" id="performance" aria-labelledby="performance-title">
       <div class="wrap">
-        <h2 id="performance-title">低延迟传输，断线自动恢复。</h2>
+        <h2 id="performance-title">低延迟传输，<br>断线自动恢复。</h2>
         <div class="performance-grid">
           <article>
             <h3>画面跟得上操作</h3>
@@ -111,88 +119,40 @@
     </section>
   </main>
   <footer class="closing" id="closing">
-    <div class="sc-stage">
-      <section class="sc-cta" aria-labelledby="closing-title">
-        <div class="sc-copy">
-          <p class="sc-pill"><svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 3 1.55 4.45L15 9l-4.45 1.55L9 15l-1.55-4.45L3 9l4.45-1.55zM18 13l.9 2.6L21.5 16.5l-2.6.9L18 20l-.9-2.6-2.6-.9 2.6-.9z"/></svg> 无线副屏</p>
-          <h2 id="closing-title"><span class="sc-line">让手边的屏幕</span><span class="sc-line">成为你的副屏。</span></h2>
-          <p class="sc-intro">在电脑上打开 SideScreen，让同一局域网里的手机或平板扫码配对。把笔记拖到副屏，主屏留给手头的工作。</p>
-          <a class="sc-action" href="guide/">连接第一块副屏 <svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
-        </div>
-        <div class="sc-showcase">
-          <div class="sc-panel" aria-hidden="true">
-            <div class="sc-panel-window">
-              <div class="sc-panel-bar">
-                <svg class="sc-panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="4.5" width="15" height="11.5" rx="2"/><path d="M7 19.5h7m-4.5-3.5v3.5"/><rect x="14.5" y="10.5" width="7" height="9" rx="1.4" fill="#30251c"/></svg>
-                <span>SideScreen</span><span class="sc-panel-ready">主机已就绪</span>
-              </div>
-              <div class="sc-panel-content">
-                <strong class="sc-panel-title">显示器工作台</strong>
-                <div class="sc-panel-map">
-                  <img class="sc-panel-diagram" src="assets/display-pair.svg" width="268" height="172" alt="">
-                </div>
-                <div class="sc-panel-device">
-                  <svg class="sc-panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="5" width="19" height="14" rx="2.2"/><path d="M17.7 11v2"/></svg>
-                  <span>平板</span><span class="sc-panel-spec">1280 × 800</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <div class="sc-directory">
-        <div class="sc-brand-info">
-          <a class="sc-brand" href="./" aria-label="SideScreen 首页"><span class="sc-brand-mark" aria-hidden="true"></span>SideScreen</a>
-          <p>把手机、平板和备用电脑变成桌面的延伸。</p>
-          <div class="sc-social">
-            <a href="https://github.com/sidescreen/sidescrn.com/issues" aria-label="反馈问题" title="反馈问题"><svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h16v12H9l-5 4z"/><path d="M8 9h8m-8 4h5"/></svg></a>
-            <a href="https://github.com/sidescreen/sidescrn.com/releases" aria-label="查看发布记录" title="查看发布记录"><svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3.5 4.5.4 7.2 8.5 8.5 7.9-7.9-8.5-8.5-7.2-.4a1 1 0 0 0-1.1 1.1Z"/><circle cx="8.1" cy="8" r="1.2"/></svg></a>
-            <a href="https://github.com/sidescreen/sidescrn.com/releases.atom" aria-label="版本更新订阅源" title="版本更新订阅源"><svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1.1" fill="currentColor"/><path d="M4 10a10 10 0 0 1 10 10M4 4a16 16 0 0 1 16 16"/></svg></a>
-          </div>
-        </div>
-        <nav aria-label="产品">
-          <h3>产品</h3>
-          <ul>
-            <li><a href="#devices">使用场景</a></li>
-            <li><a href="#performance">传输体验</a></li>
-            <li><a href="https://github.com/sidescreen/sidescrn.com/releases">版本记录</a></li>
-          </ul>
-        </nav>
-        <nav aria-label="支持">
-          <h3>支持</h3>
-          <ul>
-            <li><a href="guide/#requirements">主机要求</a></li>
-            <li><a href="guide/#pairing">扫码配对</a></li>
-            <li><a href="guide/#troubleshooting">连接排查</a></li>
-            <li><a href="sitemap.xml">站点地图</a></li>
-          </ul>
-        </nav>
-        <div class="sc-updates">
-          <h3>订阅版本更新</h3>
-          <a class="sc-feed" href="https://github.com/sidescreen/sidescrn.com/releases.atom">获取更新订阅源<span class="sc-feed-key"><svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></a>
-          <p>在订阅阅读器中关注新版本。</p>
-        </div>
+    <section class="sc-cta" aria-labelledby="closing-title">
+      <img class="sc-hand sc-hand-left" src="assets/marble-left.png" width="582" height="290" loading="lazy" decoding="async" alt="">
+      <div class="sc-copy">
+        <h2 id="closing-title">连接你的副屏。</h2>
+        <p>在电脑上打开 SideScreen，用同一局域网里的手机或平板扫描二维码。</p>
+        <a class="sc-action" href="guide/">查看连接指南 <span class="arrow" aria-hidden="true">→</span></a>
       </div>
+      <img class="sc-hand sc-hand-right" src="assets/marble-right.png" width="558" height="328" loading="lazy" decoding="async" alt="">
+    </section>
+    <div class="sc-directory wrap">
       <div class="sc-imprint">
-        <img class="sc-hand sc-hand-left" src="assets/marble-left.png" width="582" height="290" loading="lazy" decoding="async" alt="">
-        <img class="sc-hand sc-hand-right" src="assets/marble-right.png" width="558" height="328" loading="lazy" decoding="async" alt="">
-        <p class="sc-credit">© 2026 SideScreen<small>浏览器无线副屏</small></p>
-        <div class="sc-wordmark" aria-hidden="true">SideScreen</div>
+        <a class="brand" href="./" aria-label="SideScreen 首页"><img src="assets/brand-mark.png" width="35" height="35" alt="">SideScreen</a>
+        <p>© 2026 SideScreen</p>
       </div>
+      <nav aria-labelledby="footer-product">
+        <h3 id="footer-product">产品</h3>
+        <ul>
+          <li><a href="#devices">使用场景</a></li>
+          <li><a href="#performance">传输体验</a></li>
+          <li><a href="https://github.com/sidescreen/sidescrn.com/releases">版本记录</a></li>
+          <li><a class="sc-feed" href="https://github.com/sidescreen/sidescrn.com/releases.atom">订阅版本更新</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-support">
+        <h3 id="footer-support">支持</h3>
+        <ul>
+          <li><a href="guide/#requirements">主机要求</a></li>
+          <li><a href="guide/#pairing">扫码配对</a></li>
+          <li><a href="guide/#troubleshooting">连接排查</a></li>
+          <li><a href="https://github.com/sidescreen/sidescrn.com/issues">反馈问题</a></li>
+          <li><a href="sitemap.xml">站点地图</a></li>
+        </ul>
+      </nav>
     </div>
   </footer>
-  <script>
-    if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
-      const entrance = new IntersectionObserver(entries => {
-        for (const entry of entries) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('sc-entered');
-            entrance.unobserve(entry.target);
-          }
-        }
-      });
-      document.querySelectorAll('#closing .sc-cta, #closing .sc-directory').forEach(section => entrance.observe(section));
-    }
-  </script>
 </body>
 </html>

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>SideScreen | Turn your phone, tablet or spare computer into a second monitor</title>
   <meta name="description" content="Need a second monitor on the go? Extend your desktop to a phone, tablet or spare computer through its browser. SideScreen streams over your local network with low latency and automatic reconnection.">
-  <meta name="theme-color" content="#faf9f4">
+  <meta name="theme-color" content="#faf9f6">
   <link rel="canonical" href="https://sidescrn.com/en/">
   <link rel="alternate" hreflang="zh-CN" href="https://sidescrn.com/">
   <link rel="alternate" hreflang="en" href="https://sidescrn.com/en/">
@@ -17,14 +17,14 @@
   <meta property="og:title" content="SideScreen | Turn your phone, tablet or spare computer into a second monitor">
   <meta property="og:description" content="Need a second monitor on the go? Extend your desktop to a phone, tablet or spare computer through its browser. SideScreen streams over your local network with low latency and automatic reconnection.">
   <meta property="og:url" content="https://sidescrn.com/en/">
-  <meta property="og:image" content="https://sidescrn.com/assets/phone-display-social.jpg">
+  <meta property="og:image" content="https://sidescrn.com/assets/phone-display-studio-social.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="A laptop shows a sunset slide while a phone on a stand displays the speaker’s notes in its browser.">
+  <meta property="og:image:alt" content="A laptop shows a slide of desert dunes while a phone beside it displays speaker notes.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/brand-mark.png" type="image/png">
-  <link rel="stylesheet" href="../assets/site.css?v=47b61644fa7c">
-  <link rel="stylesheet" href="../assets/closing.css?v=47c4bc857111">
+  <link rel="stylesheet" href="../assets/site.css?v=b41388790127">
+  <link rel="stylesheet" href="../assets/closing.css?v=5abfa7d5ff8f">
   <script type="application/ld+json">{
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
@@ -41,7 +41,7 @@
   ],
   "description": "Need a second monitor on the go? Extend your desktop to a phone, tablet or spare computer through its browser. SideScreen streams over your local network with low latency and automatic reconnection.",
   "url": "https://sidescrn.com/en/",
-  "image": "https://sidescrn.com/assets/phone-display-social.jpg"
+  "image": "https://sidescrn.com/assets/phone-display-studio-social.jpg"
 }</script>
 </head>
 <body>
@@ -50,6 +50,7 @@
     <div class="mast-inner wrap">
       <a class="brand" href="./" aria-label="SideScreen home"><img src="../assets/brand-mark.png" width="35" height="35" alt="">SideScreen</a>
       <nav class="navigation" aria-label="Main navigation">
+        <a href="./#devices">Use cases</a>
         <a href="./#performance">Performance</a>
       </nav>
       <div class="tools">
@@ -59,44 +60,51 @@
     </div>
   </header>
   <main id="main">
-    <section class="cover" aria-labelledby="hero-title">
-      <div class="cover-inner">
-        <div class="cover-copy">
-          <p class="category">Wireless browser display</p>
-          <h1 id="hero-title">Need a second screen?<em>Use your phone.</em></h1>
-          <p class="cover-lead">Presenting on the go? Put your notes on your phone. A tablet or spare computer works too. Connect it to the same local network as your host and open a compatible browser.</p>
-          <div class="cover-actions" id="downloads">
-            <a class="primary" href="https://github.com/sidescreen/sidescrn.com/releases/latest/download/SideScreen-Windows-x86_64.exe">Download for Windows x64 <span class="arrow" aria-hidden="true">↓</span></a>
-            <a class="primary secondary" href="https://github.com/sidescreen/sidescrn.com/releases/latest/download/SideScreen-Linux-x86_64.tar.gz">Download for Linux x64 <span class="arrow" aria-hidden="true">↓</span></a>
-          </div>
-          <div class="cover-actions cover-links">
-            <a class="cover-link" href="guide/">Read the setup guide <span class="arrow" aria-hidden="true">→</span></a>
-            <a class="cover-link" href="#performance">Latency &amp; stability <span class="arrow" aria-hidden="true">↓</span></a>
+    <section class="cover wrap" aria-labelledby="hero-title">
+      <div class="cover-copy">
+        <h1 id="hero-title">Your phone. <em>A second screen.</em></h1>
+        <div class="cover-summary">
+          <p class="cover-lead">Run SideScreen on your computer, then open a browser on a phone, tablet or spare computer on the same local network.</p>
+          <div class="cover-actions" id="downloads" role="group" aria-label="Download SideScreen">
+            <a class="primary" href="https://github.com/sidescreen/sidescrn.com/releases/latest/download/SideScreen-Windows-x86_64.exe" aria-label="Download for Windows x64"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Windows x64</a>
+            <a class="primary secondary" href="https://github.com/sidescreen/sidescrn.com/releases/latest/download/SideScreen-Linux-x86_64.tar.gz" aria-label="Download for Linux x64"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Linux x64</a>
           </div>
         </div>
-        <figure class="cover-photo">
-          <img src="../assets/phone-display.webp" width="1536" height="1024" fetchpriority="high" alt="A laptop shows a sunset slide while a phone on a stand displays the speaker’s notes in its browser.">
-          <figcaption><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M10 5h4m-3.5 14h3"/></svg> Phone display · Speaker notes</figcaption>
-        </figure>
       </div>
+      <figure class="cover-photo">
+        <img src="../assets/phone-display-studio.webp" width="1939" height="811" fetchpriority="high" alt="A laptop shows a slide of desert dunes while a phone beside it displays speaker notes.">
+        <figcaption>Slides on the laptop. Speaker notes on the phone.</figcaption>
+      </figure>
     </section>
 
     <section class="devices wrap" id="devices" aria-labelledby="devices-title">
       <div class="device-story">
-        <h2 id="devices-title">Use the screen<span>you have with you.</span></h2>
-        <p>Run SideScreen on your computer. A phone, tablet or spare laptop can show a separate desktop in its browser.</p>
+        <h2 id="devices-title">Use the screen you have.</h2>
+        <p>On the go or at your desk, move one window to the screen beside you.</p>
         <a class="text-link" href="guide/#requirements">Check host requirements <span class="arrow" aria-hidden="true">→</span></a>
       </div>
       <ul class="device-list">
-              <li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M10 5h4m-3.5 14h3"/></svg><div><h3>Phone for a presentation</h3><p>Keep your talking points on the phone and the slides on your laptop.</p></div></li>
-              <li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M18.5 10.5v3"/></svg><div><h3>Tablet for reference</h3><p>Stand your tablet upright for reference material while you write on the main screen.</p></div></li>
-              <li><svg class="icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><rect x="2" y="3.5" width="20" height="14" rx="1.5"/><path d="M8 21h8m-4-3.5V21"/></svg><div><h3>Spare computer at your desk</h3><p>Open a full-screen preview on the spare computer and keep editing on the host.</p></div></li>
+        <li>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="6.5" y="2" width="11" height="20" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
+          <h3>Phone</h3>
+          <p>Read your notes while your laptop shows the slides.</p>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M18.5 10.5v3"/></svg>
+          <h3>Tablet</h3>
+          <p>Keep a reference open beside the document you’re writing.</p>
+        </li>
+        <li>
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="3.5" width="20" height="14" rx="1.5"/><path d="M8 21h8m-4-3.5V21"/></svg>
+          <h3>Spare computer</h3>
+          <p>Watch a full-screen preview while you edit on the main screen.</p>
+        </li>
       </ul>
     </section>
 
     <section class="performance" id="performance" aria-labelledby="performance-title">
       <div class="wrap">
-        <h2 id="performance-title">Low latency. Automatic recovery.</h2>
+        <h2 id="performance-title">Low latency.<br>Automatic recovery.</h2>
         <div class="performance-grid">
           <article>
             <h3>Responsive updates</h3>
@@ -111,88 +119,40 @@
     </section>
   </main>
   <footer class="closing" id="closing">
-    <div class="sc-stage">
-      <section class="sc-cta" aria-labelledby="closing-title">
-        <div class="sc-copy">
-          <p class="sc-pill"><svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 3 1.55 4.45L15 9l-4.45 1.55L9 15l-1.55-4.45L3 9l4.45-1.55zM18 13l.9 2.6L21.5 16.5l-2.6.9L18 20l-.9-2.6-2.6-.9 2.6-.9z"/></svg> Wireless second display</p>
-          <h2 id="closing-title"><span class="sc-line">More room for</span><span class="sc-line">your desktop.</span></h2>
-          <p class="sc-intro">Open SideScreen on your computer, then pair a phone or tablet on the same network. Move your notes to the second screen and keep your work in view.</p>
-          <a class="sc-action" href="guide/">Connect a second screen <svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
-        </div>
-        <div class="sc-showcase">
-          <div class="sc-panel" aria-hidden="true">
-            <div class="sc-panel-window">
-              <div class="sc-panel-bar">
-                <svg class="sc-panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2.5" y="4.5" width="15" height="11.5" rx="2"/><path d="M7 19.5h7m-4.5-3.5v3.5"/><rect x="14.5" y="10.5" width="7" height="9" rx="1.4" fill="#30251c"/></svg>
-                <span>SideScreen</span><span class="sc-panel-ready">Host ready</span>
-              </div>
-              <div class="sc-panel-content">
-                <strong class="sc-panel-title">Display workspace</strong>
-                <div class="sc-panel-map">
-                  <img class="sc-panel-diagram" src="../assets/display-pair.svg" width="268" height="172" alt="">
-                </div>
-                <div class="sc-panel-device">
-                  <svg class="sc-panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="5" width="19" height="14" rx="2.2"/><path d="M17.7 11v2"/></svg>
-                  <span>Tablet</span><span class="sc-panel-spec">1280 × 800</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <div class="sc-directory">
-        <div class="sc-brand-info">
-          <a class="sc-brand" href="./" aria-label="SideScreen home"><span class="sc-brand-mark" aria-hidden="true"></span>SideScreen</a>
-          <p>Turn a spare phone, tablet or computer into an extension of your desktop.</p>
-          <div class="sc-social">
-            <a href="https://github.com/sidescreen/sidescrn.com/issues" aria-label="Report an issue" title="Report an issue"><svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5h16v12H9l-5 4z"/><path d="M8 9h8m-8 4h5"/></svg></a>
-            <a href="https://github.com/sidescreen/sidescrn.com/releases" aria-label="View releases" title="View releases"><svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3.5 4.5.4 7.2 8.5 8.5 7.9-7.9-8.5-8.5-7.2-.4a1 1 0 0 0-1.1 1.1Z"/><circle cx="8.1" cy="8" r="1.2"/></svg></a>
-            <a href="https://github.com/sidescreen/sidescrn.com/releases.atom" aria-label="Release feed" title="Release feed"><svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1.1" fill="currentColor"/><path d="M4 10a10 10 0 0 1 10 10M4 4a16 16 0 0 1 16 16"/></svg></a>
-          </div>
-        </div>
-        <nav aria-label="Product">
-          <h3>Product</h3>
-          <ul>
-            <li><a href="#devices">Use cases</a></li>
-            <li><a href="#performance">Performance</a></li>
-            <li><a href="https://github.com/sidescreen/sidescrn.com/releases">Release notes</a></li>
-          </ul>
-        </nav>
-        <nav aria-label="Support">
-          <h3>Support</h3>
-          <ul>
-            <li><a href="guide/#requirements">System requirements</a></li>
-            <li><a href="guide/#pairing">Pair your devices</a></li>
-            <li><a href="guide/#troubleshooting">Troubleshooting</a></li>
-            <li><a href="../sitemap.xml">Sitemap</a></li>
-          </ul>
-        </nav>
-        <div class="sc-updates">
-          <h3>Subscribe to releases</h3>
-          <a class="sc-feed" href="https://github.com/sidescreen/sidescrn.com/releases.atom">Open release feed<span class="sc-feed-key"><svg class="sc-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></span></a>
-          <p>Follow new versions in your feed reader.</p>
-        </div>
+    <section class="sc-cta" aria-labelledby="closing-title">
+      <img class="sc-hand sc-hand-left" src="../assets/marble-left.png" width="582" height="290" loading="lazy" decoding="async" alt="">
+      <div class="sc-copy">
+        <h2 id="closing-title">Pair your screens.</h2>
+        <p>Open SideScreen on your computer, then scan its QR code with your phone or tablet.</p>
+        <a class="sc-action" href="guide/">Read the setup guide <span class="arrow" aria-hidden="true">→</span></a>
       </div>
+      <img class="sc-hand sc-hand-right" src="../assets/marble-right.png" width="558" height="328" loading="lazy" decoding="async" alt="">
+    </section>
+    <div class="sc-directory wrap">
       <div class="sc-imprint">
-        <img class="sc-hand sc-hand-left" src="../assets/marble-left.png" width="582" height="290" loading="lazy" decoding="async" alt="">
-        <img class="sc-hand sc-hand-right" src="../assets/marble-right.png" width="558" height="328" loading="lazy" decoding="async" alt="">
-        <p class="sc-credit">© 2026 SideScreen<small>Wireless browser display</small></p>
-        <div class="sc-wordmark" aria-hidden="true">SideScreen</div>
+        <a class="brand" href="./" aria-label="SideScreen home"><img src="../assets/brand-mark.png" width="35" height="35" alt="">SideScreen</a>
+        <p>© 2026 SideScreen</p>
       </div>
+      <nav aria-labelledby="footer-product">
+        <h3 id="footer-product">Product</h3>
+        <ul>
+          <li><a href="#devices">Use cases</a></li>
+          <li><a href="#performance">Performance</a></li>
+          <li><a href="https://github.com/sidescreen/sidescrn.com/releases">Release notes</a></li>
+          <li><a class="sc-feed" href="https://github.com/sidescreen/sidescrn.com/releases.atom">Release feed</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-support">
+        <h3 id="footer-support">Support</h3>
+        <ul>
+          <li><a href="guide/#requirements">System requirements</a></li>
+          <li><a href="guide/#pairing">Pair your devices</a></li>
+          <li><a href="guide/#troubleshooting">Troubleshooting</a></li>
+          <li><a href="https://github.com/sidescreen/sidescrn.com/issues">Report an issue</a></li>
+          <li><a href="../sitemap.xml">Sitemap</a></li>
+        </ul>
+      </nav>
     </div>
   </footer>
-  <script>
-    if ('IntersectionObserver' in window && matchMedia('(prefers-reduced-motion: no-preference)').matches) {
-      const entrance = new IntersectionObserver(entries => {
-        for (const entry of entries) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('sc-entered');
-            entrance.unobserve(entry.target);
-          }
-        }
-      });
-      document.querySelectorAll('#closing .sc-cta, #closing .sc-directory').forEach(section => entrance.observe(section));
-    }
-  </script>
 </body>
 </html>
