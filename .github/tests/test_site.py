@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 
 
 ROOT = Path(__file__).resolve().parents[2]
-PAGES = {"": "zh-CN", "en/": "en", "guide/": "zh-CN", "en/guide/": "en"}
+PAGES = {"": "en", "zh/": "zh-CN", "guide/": "en", "zh/guide/": "zh-CN"}
 
 
 class Page(HTMLParser):
@@ -49,10 +49,10 @@ class SiteTests(unittest.TestCase):
 
     def test_homepage_content(self):
         topics = {
-            "": [r"浏览器", r"手机", r"临时|应急|偶尔|需要时|随手|出差",
+            "zh/": [r"浏览器", r"手机", r"临时|应急|偶尔|需要时|随手|出差",
                  r"局域网|同一.{0,12}网络|同一.{0,12}wi-?fi",
                  r"低延迟", r"重连|恢复|重新连|接回|断线|断开"],
-            "en/": [r"browser", r"phone|handset", r"temporar|in a pinch|when(?:ever)? you need|on the go|occasional|on demand",
+            "": [r"browser", r"phone|handset", r"temporar|in a pinch|when(?:ever)? you need|on the go|occasional|on demand",
                     r"local network|\blan\b|same.{0,15}(?:network|wi-?fi)",
                     r"low latency", r"reconnect|resume|restor|disconnect|connect again"],
         }
@@ -64,13 +64,13 @@ class SiteTests(unittest.TestCase):
 
     def test_homepage_downloads(self):
         base = "https://github.com/sidescreen/sidescrn.com/releases/latest/download/"
-        for path in ("", "en/"):
+        for path in ("", "zh/"):
             for name in ("SideScreen-Windows-x86_64.exe", "SideScreen-Linux-x86_64.tar.gz"):
                 with self.subTest(path=path, asset=name):
                     self.assertEqual(len(self.pages[path].find("a", href=base + name)), 1)
 
     def test_homepage_closing_section(self):
-        for path in ("", "en/"):
+        for path in ("", "zh/"):
             with self.subTest(path=path):
                 page = self.pages[path]
                 self.assertEqual(len(page.find("footer", id="closing")), 1)
@@ -86,7 +86,7 @@ class SiteTests(unittest.TestCase):
                                      f"/assets/marble-{side}.png")
 
     def test_setup_is_in_the_guide(self):
-        for path in ("", "en/"):
+        for path in ("", "zh/"):
             with self.subTest(path=path):
                 home = self.pages[path]
                 self.assertFalse(home.find("section", id="how"))
@@ -95,7 +95,7 @@ class SiteTests(unittest.TestCase):
                 self.assertTrue(self.pages[path + "guide/"].find("section", id="pairing"))
 
     def test_homepage_phone_images(self):
-        for path, phone in [("", "手机"), ("en/", "phone|handset")]:
+        for path, phone in [("zh/", "手机"), ("", "phone|handset")]:
             page = self.pages[path]
             with self.subTest(path=path, image="hero"):
                 hero = page.main_images[0]
@@ -105,6 +105,15 @@ class SiteTests(unittest.TestCase):
                 image = page.find("meta", property="og:image")[0]["content"]
                 self.assertTrue(image.startswith(self.base + "assets/phone-display"))
                 self.assertRegex(page.find("meta", property="og:image:alt")[0]["content"].lower(), phone)
+
+    def test_legacy_english_pages(self):
+        for path in ("", "guide/"):
+            with self.subTest(path=path):
+                alias = Page(ROOT / "en" / path / "index.html")
+                base, = alias.find("base")
+                self.assertEqual(urljoin(self.base + "en/" + path, base["href"]), self.base + path)
+                self.assertEqual(alias.source.replace(f'  <base href="{base["href"]}">\n', ""),
+                                 self.pages[path].source)
 
     def test_sitemap(self):
         self.assertTrue(self.base.startswith("https://") and self.base.endswith("/"))
@@ -124,7 +133,7 @@ class SiteTests(unittest.TestCase):
                 self.assertTrue(page.find("meta", name="description")[0]["content"])
                 group = "guide/" if path.endswith("guide/") else ""
                 alternates = {a["hreflang"]: a["href"] for a in page.find("link", rel="alternate")}
-                self.assertEqual(alternates, {"zh-CN": self.base + group, "en": self.base + "en/" + group,
+                self.assertEqual(alternates, {"zh-CN": self.base + "zh/" + group, "en": self.base + group,
                                               "x-default": self.base + group})
                 other = page.find("a", **{"class": "locale"})[0]
                 self.assertEqual(urljoin(url, other["href"]), alternates[other["hreflang"]])

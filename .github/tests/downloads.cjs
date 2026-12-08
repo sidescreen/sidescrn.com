@@ -15,7 +15,7 @@ for (const language of ['en', 'zh']) {
     const browser = await chromium.launch();
     t.after(() => browser.close());
     const page = await browser.newPage({javaScriptEnabled: false});
-    const home = pathToFileURL(path.join(__dirname, '../..', language === 'en' ? 'en' : '', 'index.html')).href;
+    const home = pathToFileURL(path.join(__dirname, '../..', language === 'zh' ? 'zh' : '', 'index.html')).href;
     await page.route('https://**', route => route.abort());
     await page.route(latest + '*', route => route.fulfill({
       headers: {'Content-Disposition': 'attachment; filename="' + route.request().url().split('/').pop() + '"'},
