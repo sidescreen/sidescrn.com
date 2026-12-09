@@ -74,6 +74,17 @@ class SiteTests(unittest.TestCase):
                 with self.subTest(path=path, asset=asset):
                     self.assertEqual(len(self.pages[path].find("a", href=base + asset)), 1)
 
+    def test_english_homepage_title(self):
+        page = self.pages[""]
+        title = "Turn Your Browser into a Second Monitor | SideScreen"
+        self.assertIn(f"<title>{title}</title>", page.source)
+        self.assertEqual(page.find("meta", property="og:title")[0]["content"], title)
+
+    def test_mac_installer_requirements(self):
+        for path, chip in [("guide/", "Apple silicon"), ("zh/guide/", "Apple 芯片")]:
+            with self.subTest(path=path):
+                self.assertIn(chip, " ".join(self.pages[path].main_text))
+
     def test_homepage_closing_section(self):
         for path in ("", "zh/"):
             with self.subTest(path=path):
@@ -146,6 +157,12 @@ class SiteTests(unittest.TestCase):
                 data = json.loads(raw_json)
                 self.assertEqual(data["@context"], "https://schema.org")
                 self.assertEqual(data["url"], url)
+                if path in ("", "zh/"):
+                    self.assertEqual(data["@type"], "SoftwareApplication")
+                    self.assertEqual(data["offers"]["@type"], "Offer")
+                    self.assertEqual(float(data["offers"]["price"]), 0)
+                    free = "免费" if path == "zh/" else "for free"
+                    self.assertIn(free, " ".join(page.main_text))
                 image = page.find("meta", property="og:image")[0]["content"]
                 self.assertTrue(image.startswith(self.base))
                 self.assertTrue((ROOT / image[len(self.base):]).is_file())
