@@ -63,11 +63,16 @@ class SiteTests(unittest.TestCase):
                     self.assertRegex(body, pattern)
 
     def test_homepage_downloads(self):
-        base = "https://github.com/sidescreen/sidescrn.com/releases/latest/download/"
+        base = "https://github.com/sidescreen/sidescrn.com/releases/"
+        downloads = (
+            "latest/download/SideScreen-Windows-x86_64.exe",
+            "latest/download/SideScreen-Linux-x86_64.tar.gz",
+            "download/v0.1.2/SideScreen-macOS-arm64.dmg",
+        )
         for path in ("", "zh/"):
-            for name in ("SideScreen-Windows-x86_64.exe", "SideScreen-Linux-x86_64.tar.gz"):
-                with self.subTest(path=path, asset=name):
-                    self.assertEqual(len(self.pages[path].find("a", href=base + name)), 1)
+            for asset in downloads:
+                with self.subTest(path=path, asset=asset):
+                    self.assertEqual(len(self.pages[path].find("a", href=base + asset)), 1)
 
     def test_homepage_closing_section(self):
         for path in ("", "zh/"):
