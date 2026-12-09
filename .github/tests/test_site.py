@@ -161,6 +161,7 @@ class SiteTests(unittest.TestCase):
                     self.assertEqual(data["@type"], "SoftwareApplication")
                     self.assertEqual(data["offers"]["@type"], "Offer")
                     self.assertEqual(float(data["offers"]["price"]), 0)
+                    self.assertEqual(data["offers"]["priceCurrency"], "USD")
                     free = "免费" if path == "zh/" else "for free"
                     self.assertIn(free, " ".join(page.main_text))
                 image = page.find("meta", property="og:image")[0]["content"]
